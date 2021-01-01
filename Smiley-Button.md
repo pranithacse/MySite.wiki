@@ -1,0 +1,1 @@
+Laugh Laugh Laugh!![](https://1.bp.blogspot.com/-RSLCREOgIdo/T73fndmRTSI/AAAAAAAAAkA/lEOxSqp_HKQ/s1600/smiley-face.jpg)
